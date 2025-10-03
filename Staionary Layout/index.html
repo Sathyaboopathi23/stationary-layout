@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    STATIONARY WEBSITE
+  </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color:#FFF5F7;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      padding: 10px 20px;
+      margin-top: 20px;
+      }
+
+  
+    .logo img {
+      height: 50px;
+    }
+
+    .brand-name {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 1.5rem;
+      font-weight: 600;
+
+    }
+
+   
+    .nav-icons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-icons a {
+      text-decoration: none;
+      color: black;
+      font-size: 1.3rem;
+      transition: color 0.3s;
+    }
+
+    header {
+      margin-bottom: 50px;
+    }
+
+    header a{
+        text-decoration: none;
+        color: black;
+    }
+  
+    @media (max-width: 768px) {
+      .brand-name {
+        font-size: 1.2rem;
+      }
+    }
+
+    .hide::after {
+    display: none !important;
+  }
+
+  .dropdown-item:hover{
+border: 1px solid black;
+padding: 10px 20px;
+    }
+
+.input-group-text {
+     border: 1px solid black;
+      color: black;
+      border-right: none;
+    }
+
+.input-group input{
+border-radius: none;
+border-right: none;
+border: 1px solid black;
+padding: 20px;
+    }
+
+.container1{
+  display: grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+  margin: 10px;
+  }
+.card {
+  background-color: #E6E6FA ;
+  text-align: center;
+  cursor: pointer;
+  transition: border 0.3s ease-in-out;
+  border: 1PX solid transparent;
+  border-radius: 0;
+  }
+
+.card:hover{
+  border-right: 1px solid #b7b7bc;
+  
+}
+
+
+ .card-content {
+      transition: transform 0.3s ease;
+      cursor: auto;
+    }
+
+.card:hover .card-content {
+      transform: scale(1.01) translateY(5px); 
+    }
+
+
+.card img{
+width: 90%;
+height: 250px;
+object-fit: cover;
+}
+
+.card h4, .card1 h4{
+  color:rgb(47, 47, 120);
+  margin: 15px 5px;
+  font-weight: bold;
+  }
+.card p, .card1 p{
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 0;
+}
+.card1 {
+ background-color: #E6E6FA ;
+  text-align: center;
+  cursor: pointer;
+position: relative;
+  border: 1PX solid transparent;
+  border-radius: 0;
+  }
+
+.card1 img{
+width: 100%;
+height: 250px;
+object-fit: cover;
+}
+
+  .badge {
+      position: absolute;
+      top: 0px;
+      left: 0px;
+      background: rgb(21, 85, 21);
+      color: white;
+      font-size: 0.8rem;
+      padding: 5px 10px;
+      border-radius: 0 8px 0 8px;
+     
+    }
+
+ .crd{
+  transition: brightness 0.3s ease-in-out;
+}
+
+.crd:hover{
+filter: brightness(90%);
+}
+
+
+footer {
+     
+      padding: 40px 60px;
+      margin-top: 100px;
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 90px;
+    }
+
+    .footer-col h3 {
+      font-weight: bold;
+      margin-bottom: 15px;
+      font-size: 1.2rem;
+      color: black;
+      margin-bottom: 10px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 30px;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 0;
+      font-size: 1.1rem;
+      color: black;
+      white-space: nowrap;
+    }
+
+   
+    .footer-bottom {
+      margin-top: 50px;
+      padding-top: 15px;
+      border-top: 1px solid black;
+    }
+
+   .social-icons {
+  margin-top: 10px;
+  display: flex;
+  justify-content: end;
+  gap: 25px;
+}
+
+.social-icons a {
+  color: black;
+  font-size: 1.2rem;
+  
+}
+  </style>
+</head>
+<body>
+<nav>
+  <div class="logo">
+  <img src="images/image 1.png" alt="logo">
+  </div>
+
+  <div class="brand-name">TINYMINISO</div>
+
+  <div class="nav-icons">
+    <a href="person.html"><i class="bi bi-person"></i></a>
+    <a href="#" data-bs-toggle="modal" data-bs-target="#search"><i class="bi bi-search"></i></a>
+    <a href="checkOut.html"><i class="bi bi-bag"></i></a>
+  </div>
+</nav>
+<header>
+  <div class="container mt-5">
+    <div class="row text-center">
+      <div class="col">
+         <h5 data-bs-toggle="modal" data-bs-target="#fiveColumnModal" style="cursor:pointer;font-weight: bolder">
+          GIFTS <i class="bi bi-caret-down"></i>    
+        </h5>
+      </div>
+
+      <div class="col">
+        <div class="dropdown"><h5 style="font-weight: bolder;white-space: nowrap;" class="dropdown-toggle hide" type="button" id="dropdownmenu" data-bs-toggle="dropdown" aria-expanded="false">SHOP BY CATEGORIES</h5>
+        <ul class="dropdown-menu w-100 text-center fs-5" aria-labelledby="dropdownMenu">
+    <li><a class="dropdown-item mt-5 mb-4" href="#">ALL STATIONARY</a></li>
+    <li><a class="dropdown-item mb-4" href="#">PEN & HIGHLITER</a></li>
+    <li><a class="dropdown-item mb-4" href="#">DESK LAMPS</a></li>
+      <li><a class="dropdown-item mb-4" href="#">SHARPNERS</a></li>
+        <li><a class="dropdown-item mb-4" href="#">ERASERS</a></li>
+          <li><a class="dropdown-item mb-4" href="#">GIFT HAMPERS</a></li>
+  </ul>
+      </div>
+      </div>
+
+      <div class="col">
+        <h5 style="font-weight: bolder;white-space: nowrap;">HOME DECOR</h5>
+      </div>
+
+      <div class="col">
+        <div class="dropdown"><h5 style="font-weight: bolder;white-space: nowrap;" class="dropdown-toggle" type="button" id="dropdownmenu" data-bs-toggle="dropdown" aria-expanded="false">STATIONARY LOVE</h5>
+        <ul class="dropdown-menu w-100 text-center fs-5" aria-labelledby="dropdownMenu">
+    <li><a class="dropdown-item mt-5 mb-4" href="#">ACTION FIGURES</a></li>
+    <li><a class="dropdown-item mb-4" href="#">ANIME GIFTS</a></li>
+    <li><a class="dropdown-item mb-4" href="#">SIPPERS</a></li>
+      <li><a class="dropdown-item mb-4" href="#">BOTTLES</a></li>
+        <li><a class="dropdown-item mb-5" href="#">LAMPS</a></li>
+          
+  </ul>
+      </div>
+      </div>
+
+      <div class="col">
+        <h5 style="font-weight: bolder;white-space: nowrap;">SHOW ME ALL</h5>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<div class="modal fade" id="fiveColumnModal" tabindex="-1">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-body">
+        <div class="row text-start">
+          <div class="col">
+            <h5 class="fw-bold text-dark">NEW ARRIVALS</h5>
+            <ul class="list-unstyled text-black fs-5">
+              <li>GIFTS BY PERSON</li>
+              <li>GIFTS FOR HIM</li>
+              <li>GIFTS FOR HER</li>
+              <li>GIFTS FOR KIDS</li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h5 class="fw-bold text-dark">GIFTS BY PERSON</h5>
+            <ul class="list-unstyled text-black fs-5">
+              <li>GIFTS FOR FRIENDS</li>
+              <li>GIFTS FOR HUSBAND</li>
+              <li>GIFTS FOR WIFE</li>
+              <li>COUPLE GIFTS</li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h5 class="fw-bold text-dark">GIFTS BY RELATIONSHIP</h5>
+            <ul class="list-unstyled text-black fs-5">
+              <li>GIFTS FOR MOM</li>
+              <li>GIFTS FOR DAD</li>
+              <li>GIFTS FOR BROTHER</li>
+              <li>GIFTS FOR SISTER</li>
+              <li>GIFTS FOR TEACHER</li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h5 class="fw-bold text-dark">GIFTS BY OCCASION</h5>
+            <ul class="list-unstyled text-black fs-5">
+              <li>BIRTHDAY GIFTS</li>
+              <li>ANNIVERSARY GIFTS</li>
+              <li>HOUSE WARMING GIFTS</li>
+              <li>RETURN GIFTS</li>
+              <li>WOMEN'S DAY GIFTS</li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h5 class="fw-bold text-dark">GIFTS BY PRICE</h5>
+            <ul class="list-unstyled text-black fs-5">
+              <li>LUXURY GIFT</li>
+              <li>GIFTS UNDER 1000</li>
+              <li>GIFTS UNDER 500</li>
+              <li>GIFTS UNDER 300</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal fade" id="search" tabindex="-1">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+     <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="input-group">
+             <input type="text" class="form-control" placeholder="Search" style="border-left: 1px solid black; border-right: none;">  <span class="input-group-text" style="border-right: 1px solid black; border-left: none;"><i class="bi bi-search"></i></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="1000">
+      <img src="images/Property 1=Frame 1.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" data-bs-interval="1000">
+      <img src="images/Property 1=Frame 2.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" data-bs-interval="1000">
+      <img src="images/image 312.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+</div>
+
+
+  <h4 style="font-weight: bolder;text-align: center; margin: 50px;color: rgb(22, 22, 118);">NEW ARRIVALS</h4>
+  
+  <div class="container1" >
+    <a href="shinchan.html" style="text-decoration: none;"><div class="card" >
+    <div class="card-content" style="cursor:pointer">
+    <img src="images/shinchan.jpg" alt="image 2"  >
+   
+<h4>PLUSH NAUGHTY SHIN-CHAN 3D</h4>
+<p>SALE PRICE RS.499.00</p>
+<p><del style="margin-bottom: 10px;">REGULAR PRICE RS.599.00</del></p>
+   </div>
+  </div></a>
+  
+   <div class="card">
+    <div class="card-content">
+    <img src="images/mirror.jpg" alt="image 2" >
+   <h4>SANRIO MIRROR WITH COMB</h4>
+   <p>SALE PRICE RS.499.00</p>
+   <p><del style="margin-bottom: 10px;">REGULAR PRICE RS.599.00</del></p>
+   </div>
+  </div>
+   <div class="card">
+    <div class="card-content">
+    <img src="images/stabler.jpg" alt="image 3" >
+   <h4>DINOSAUR STYLE STAPLER</h4>
+   <p>SALE PRICE RS.499.00</p>
+   <p><del style="margin-bottom: 10px;">REGULAR PRICE RS.599.00</del></p>
+   </div>
+  </div>
+</div>
+
+
+<h4 style="font-weight: bolder;text-align: center; margin: 50px;color: rgb(22, 22, 118);">STATIONARY LOVE</h4>
+ <div class="container1">
+  <a href="kawaii.html" style="text-decoration: none;"><div class="card1" style="height: 400px;">
+      <span class="badge">SALE</span>
+      <div class="card-content" style="cursor:pointer">
+        <img src="images/kawaii pens.jpg" alt="Kawaii Gel Pen Set">
+        <h4>KAWAII GEL PEN SET</h4>
+        <p>SALE PRICE RS. 399.00</p>
+        <p><del>REGULAR PRICE RS. 499.00</del></p>
+      </div>
+    </div></a>
+    
+
+    <div class="card1">
+      <span class="badge">SALE</span>
+      <div class="card-content">
+        <img src="images/kawaii pouch.jpg" alt="Multi Compartment Kawaii Pencil Pouch">
+        <h4>MULTI COMPARTMENT KAWAII PENCIL POUCH</h4>
+        <p>SALE PRICE RS. 499.00</p>
+        <p><del>REGULAR PRICE RS. 599.00</del></p>
+      </div>
+    </div>
+
+    <div class="card1">
+      <span class="badge">SALE</span>
+      <div class="card-content">
+        <img src="images/tape.jpg" alt="Sanrio Tape Dispenser">
+        <h4>SANRIO TAPE DISPENSER</h4>
+        <p>SALE PRICE RS. 499.00</p>
+        <p><del>REGULAR PRICE RS. 599.00</del></p>
+      </div>
+    </div>
+</div>
+
+ <h4 style="font-weight: bolder;text-align: center; margin: 50px;color: rgb(22, 22, 118);">QUIRKY BOTTELS</h4>
+ <div class="container1">
+    <div class="card1">
+     <div class="card-content">
+        <img src="images/waterbottle.jpg" alt="Cinnamoroll water bottle" style="height: 350px;">
+        <h4>CINNAMOROLL HOT AND COLD WATER BOTTLE</h4>
+        <p>SALE PRICE RS. 1,675.00</p>
+        <p><del>REGULAR PRICE RS. 1.999.00</del></p>
+      </div>
+    </div>
+
+    <div class="card1">
+      <div class="card-content">
+        <img src="images/toast.jpg" alt="TOAST WATER BOTTLE" style="height: 350px;">
+        <h4>TOAST WATER BOTTLE</h4>
+        <p>SALE PRICE RS. 1,675.00</p>
+        <p><del>REGULAR PRICE RS. 1,999.00</del></p>
+      </div>
+    </div>
+
+    <div class="card1">
+      <div class="card-content">
+        <img src="images/dual bottle.jpg" alt="SANRIO INSULATED DUAL BOTTLE" style="height: 350px;">
+        <h4>SANRIO INSULATED DUAL BOTTLE</h4>
+        <p>SALE PRICE RS. 1,675.00</p>
+        <p><del>REGULAR PRICE RS. 1,999.00</del></p>
+      </div>
+    </div>
+</div>
+
+<img src="images/bobblehead.jpg" alt="Bobblehead" height="500px" width="100%" style="margin: 50px 5px;">
+
+ <h4 style="font-weight: bolder;text-align: center; margin:0 50px 50px 50px;color: rgb(22, 22, 118);">MOST POPULAR</h4>
+
+<div class="container1" style="margin-bottom: 200px;">
+    <div class="card1 crd">
+     <div class="card-content">
+        <img src="images/sanrio bottle.jpg" alt="Sanrio hot and cold water bottle" style="height: 350px;">
+        <h4>SANRIO HOT AND COLD WATER BOTTLE</h4>
+        <p>SALE PRICE RS. 1,699.00</p>
+        <p><del>REGULAR PRICE RS. 1.799.00</del></p>
+      </div>
+    </div>
+
+    <div class="card1 crd">
+      <div class="card-content">
+        <img src="images/toast light.jpg" alt="Kawaii toast night light" style="height: 350px;">
+        <h4>KAWAII TOAST NIGHT LIGHT</h4>
+        <p>SALE PRICE RS. 1,699.00</p>
+        <p><del>REGULAR PRICE RS. 1,799.00</del></p>
+      </div>
+    </div>
+
+    <div class="card1 crd">
+      <div class="card-content">
+        <img src="images/sipper.jpg" alt="Cute snoopy sipper" style="height: 350px;">
+        <h4>CUTE SNOOPY SIPPER</h4>
+        <p>SALE PRICE RS. 1,699.00</p>
+        <p><del>REGULAR PRICE RS. 1,799.00</del></p>
+      </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-container">
+
+      <div class="footer-col">
+        <h3>QUICK LINKS</h3>
+        <ul>
+          <li>SEARCH</li>
+          <li>CONTACT US</li>
+          <li>TINYMINYMO - VISIT OUR STORE</li>
+          <li>ABOUT US</li>
+          <li>SHIPPING POLICY</li>
+          <li>RETURNS & REFUND</li>
+          <li>PRIVACY POLICY</li>
+          <li>TERMS OF SERVICE</li>
+        </ul>
+      </div>
+
+      
+      <div class="footer-col">
+        <h3>REACH OUT TO US</h3>
+        <ul style="margin-top: 50PX;"><li style="margin-bottom: 30PX;">
++91- 7834891711
+        </li>
+      <li>SUPPORT@TINYMINYMO.COM</li></ul>
+     
+      </div>
+
+      
+      <div class="footer-col">
+        <h3>CATEGORIES</h3>
+        <ul>
+          <li>GIFTS</li>
+          <li>SHOP BY CATEGORY</li>
+          <li>HOME DECOR</li>
+          <li>HOME & PERSONAL</li>
+          <li>STATIONERY LOVE</li>
+          <li>BAR & KITCHEN</li>
+          <li>OUT OF THE BOX</li>
+          <li>TECH ESSENTIALS</li>
+          <li>SHOW ME ALL</li>
+        </ul>
+      </div>
+
+     
+      <div class="footer-col">
+        <h3>SHOP BY CATEGORY</h3>
+        <ul>
+          <li>UNICORN LOVE</li>
+          <li>COUPLE GIFTS</li>
+          <li>GIFTS FOR HIM</li>
+          <li>GIFTS FOR HER</li>
+          <li>TOP SELLING PRODUCTS</li>
+          <li>SUPERHERO FANS</li>
+        </ul>
+      </div>
+
+    </div>
+
+    
+    <div class="footer-bottom">
+    
+    <div class="social-icons">
+    <a href="#"><i class="bi bi-facebook"></i></a>
+    <a href="#"><i class="bi bi-instagram"></i></a>
+  </div>
+    </div>
+  </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
+

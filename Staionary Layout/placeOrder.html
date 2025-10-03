@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    STATIONARY WEBSITE
+  </title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color:#FFF5F7;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      padding: 10px 20px;
+      margin-top: 20px;
+      }
+
+  
+    .logo img {
+      height: 50px;
+    }
+
+    .brand-name {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 1.5rem;
+      font-weight: 600;
+
+    }
+
+   
+    .nav-icons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-icons a {
+      text-decoration: none;
+      color: black;
+      font-size: 1.3rem;
+      transition: color 0.3s;
+    }
+
+   .grid{
+    display:grid;
+    grid-template-columns:60% 35%;
+    margin: 30px 20px;
+    gap: 30px;
+   }
+
+   .account{
+    margin: 15px;
+    padding: 20px;
+   }
+
+   .account p{
+    font-size: 1.2rem;
+   }
+   
+   .pay{
+    margin-top: 30px;
+   }
+
+    .summary {
+      position:fixed;
+      right: 0;
+      top: 150px;
+      background-color:white ;
+      padding: 20px;
+      border-radius: 12px;
+     
+        width: 40%;
+    }
+
+    #cardForm{
+       margin-top: 20px;
+       margin-left: 30px;
+    }
+
+    #cardForm label{
+        font-weight: bold;
+        font-size: 1.3rem;
+        margin-right: 10px;
+    }
+    #cardForm input{
+        padding: 8px;
+    }
+
+    #continueBtn{
+        margin-left: 50px;
+        background-color:#65455B;
+        padding: 5px 20px;
+        border-radius: 25px;
+        border: none;
+        color: white;
+        font-size: 1.3rem;
+        font-weight: bold;
+    }
+
+    #continueBtn1{
+        margin-left: 50px;
+        float: right;
+        
+        background-color:#65455B;
+        padding: 5px 20px;
+        border-radius: 25px;
+        border: none;
+        color: white;
+        font-size: 1.3rem;
+        font-weight: bold;
+    }
+
+    .totals {
+      font-size: 16px;
+      margin-top: 20px;
+    
+    }
+
+    .totals h4 {
+      display: flex;
+      justify-content: space-between;
+      margin: 20px;
+      color: rgb(93, 87, 87);
+    }
+
+    .totals h4 strong {
+      font-weight: bold;
+    }
+    
+    
+  </style>
+</head>
+<body>
+<nav>
+ <div class="logo"><a href="index.html">    <img src="images/image 1.png" alt="logo"></a>
+ </div>
+ <div class="brand-name">TINYMINISO</div>
+ <div class="nav-icons">
+   <a href="#"><i class="bi bi-bag"></i></a>
+ </div>
+</nav>
+
+<div class="grid">
+    <div class="account">
+        <div style="background-color: white;padding: 10px;">
+            <div style="display: flex;justify-content: space-between;"><h4 style="font-weight: bold;">Delivering To Reena</h4> <p style="color: blue;">Change</p></div>
+        <p>Address, City, State, Pincode</p>
+    <p style="color: blue;">Add Delivery Instruction</p></div>
+
+<div class="pay">
+<div style="background-color: white;padding: 10px;">
+     <h4 style="font-weight: bold;margin-bottom: 20px;">Payment Methods</h4>
+<input type="radio" style="margin-left: 25px;font-weight: bold;">
+<label for="text"><button type="button" style="border: none;background-color: white;font-weight: bold;font-size: 1.4rem;" id="creditOption">Credit Card OR Debit Card</button> <img src="images/Group 41.png" alt=""></label>
+
+
+
+    <div id="cardForm">
+    <label for="text">Card Number </label>
+         <input type="text" disabled style="border: none; background-color: lightgray;"><br><br>
+     <label for="text" style="margin-right: 35px;">Expiry Date </label>
+        <input type="text" disabled style="border: none; background-color: lightgray;">
+        <button id="continueBtn">Continue</button>
+     </div>
+
+<div style="margin: 50px 0 25px 0;">
+<input type="radio" style="margin-left: 25px;font-weight: bold;">
+<label for="text"><button type="button" style="border: none;background-color: white;font-weight: bold;font-size: 1.4rem;" id="creditOption1">Net Banking</button>
+</div>
+
+<div  id="cardForm1">
+<ul style="margin-left: 25px;list-style: circle;font-size: 1rem;">
+    <li style="margin-bottom: 10px;">HDFC Bank <img src="images/hdfc.png" alt="hdfc" style="width: 25px;margin-left: 25px;"></li>
+    <li style="margin-bottom: 10px;">AXIS Bank  <img src="images/axis.png" alt="axis" style="width: 25px;margin-left: 30px;"></li>
+    <li style="margin-bottom: 10px;">IOB Bank   <img src="images/iob.png" alt="iob" style="width: 25px;margin-left: 39px;"></li>
+    <li style="margin-bottom: 10px;">Federal Bank  <img src="images/federal.png" alt="federal" style="width: 25px;margin-left: 5px;"></li>
+<li style="margin-bottom: 10px;">ICICI Bank   <img src="images/icici.png" alt="" style="width: 25px;margin-left: 25px;"></li>
+
+   </ul>
+<button id="continueBtn1">Continue</button>
+</div>
+
+<div style="margin: 50px 0 25px 0;">
+<input type="radio" style="margin-left: 25px;font-weight: bold;">
+<label for="text"><button type="button" style="border: none;background-color: white;font-weight: bold;font-size: 1.4rem;" id="creditOption1">Cash On Delivery</button>
+</div>
+
+
+</div>
+</div>
+
+
+
+<div class="summary">
+        
+      <div class="totals">
+        <h4><span>ITEMS TOTAL</span><span>Rs 360</span></h4>
+        <h4><span>DELIVERY CHARGES</span><span style="color: green;">FREE</span></h4>
+        <div style="border-top: 1px dashed black;"></div>
+        <h4 style="color: black;"><strong>AMOUNT PAYABLE</strong><strong>Rs 360</strong></h4>
+        <p style="color: rgb(70, 68, 68);font-size: 0.8rem;margin-left: 20px;">INCLUSIVE ALL TAXES</p>
+      </div>
+<a href="thanks.html" style="text-decoration: none;text-align: center;padding: 20px 30px;background-color: #65455B; border-radius: 10px;margin: 10px 100px;"><button style="border: none;background-color:#65455B;color: white;font-weight: bold;margin: 20px;">PLACE ORDER</button></a>
+
+    </div>
+</div>
+
+<script>
+  const creditOption = document.getElementById("creditOption");
+  const cardForm = document.getElementById("cardForm");
+  const continueBtn = document.getElementById("continueBtn");
+
+  creditOption.addEventListener("click", () => {
+    cardForm.style.display = "block";
+  });
+
+  
+  continueBtn.addEventListener("click", () => {
+    cardForm.style.display = "none";
+  });
+</script>
+
+
+<script>
+  const creditOption1 = document.getElementById("creditOption1");
+  const cardForm1 = document.getElementById("cardForm1");
+  const continueBtn1 = document.getElementById("continueBtn1");
+
+  creditOption1.addEventListener("click", () => {
+    cardForm1.style.display = "block";
+  });
+
+  
+  continueBtn1.addEventListener("click", () => {
+    cardForm1.style.display = "none";
+  });
+</script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
